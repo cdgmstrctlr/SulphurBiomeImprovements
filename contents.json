@@ -31,6 +31,15 @@
 			"path": "features/ps_column_top.json"
 		},
 		{
+			"path": "features/ps_orig_sequence.json"
+		},
+		{
+			"path": "features/potent_sulfur_lichen_search.json"
+		},
+		{
+			"path": "features/potent_sulfur_lichen_feature.json"
+		},
+		{
 			"path": "features/sulfur_pool_flat_filter.json"
 		},
 		{

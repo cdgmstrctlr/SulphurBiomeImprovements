@@ -6,7 +6,8 @@
 		},
 		"features": [
 			"cmc:find_air_column",
-			"minecraft:potent_sulfur_search_embedpos"
+			"minecraft:potent_sulfur_search_embedpos",
+			"cmc:potent_sulfur_lichen_search"
 		]
 	}
 }

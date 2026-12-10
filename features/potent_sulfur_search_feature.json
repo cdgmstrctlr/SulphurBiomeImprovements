@@ -7,7 +7,7 @@
 		"early_out": "none", //first_failure",
 		"features": [
 			//"cmc:debug_anchor_point",
-			"minecraft:potent_sulfur_search_embedpos",
+			"cmc:ps_orig_sequence",
 			"cmc:ps_column_sequence"
 		]
 	}

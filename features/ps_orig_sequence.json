@@ -1,0 +1,12 @@
+{
+	"format_version": "1.21.40",
+	"minecraft:sequence_feature": {
+		"description": {
+			"identifier": "cmc:ps_orig_sequence"
+		},
+		"features": [
+			"minecraft:potent_sulfur_search_embedpos",
+			"cmc:potent_sulfur_lichen_search"
+		]
+	}
+}

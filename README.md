@@ -9,6 +9,9 @@ This add‑on improves several aspects of the new sulfur biome in Minecraft Bedr
 - **Improved Potent Sulfur Placement**  
   Potent sulfur now almost always generates in water with air above it, allowing noxious gases to be visible.
 
+- **Glowing sulfur cave pools**
+  Glow lichen is placed on top of the naturally generating potent sulfur blocks to create a glow effect in these underground pools.
+
 - **Optimized Sulfur Pool Generation**  
   Reduces sulfur pool generation retries to improve performance with minimal impact on pool count.
 
